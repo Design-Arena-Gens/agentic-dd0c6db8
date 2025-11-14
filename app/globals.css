@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0f12;
+  --card: #0f1419;
+  --muted: #9fb3c8;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, #0b0f12 0%, #101820 100%);
+  color: white;
+}
+
+.container {
+  @apply max-w-5xl mx-auto px-4;
+}
+
+.card {
+  @apply bg-neutral-900/60 backdrop-blur rounded-xl border border-white/10 shadow-xl;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors disabled:opacity-60 disabled:cursor-not-allowed;
+}
+.btn-primary {
+  @apply btn bg-brand-500 hover:bg-brand-600 text-white;
+}
+.btn-secondary {
+  @apply btn bg-neutral-800 hover:bg-neutral-700 text-white;
+}
+.input, .select, .textarea {
+  @apply w-full bg-neutral-900/70 border border-white/10 rounded-lg px-3 py-2 text-sm text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-brand-500/50;
+}
+.label {
+  @apply block text-sm font-medium text-neutral-200 mb-1;
+}
+.section-title {
+  @apply text-xl font-semibold text-white;
+}
